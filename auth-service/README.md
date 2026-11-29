@@ -1,0 +1,1 @@
+CivicVote auth-service\nSee root project instructions. Port/configuration is in src/main/resources.\n
